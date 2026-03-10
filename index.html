@@ -14,8 +14,8 @@
         }
         
         body {
-            background: linear-gradient(135deg, black 0%, #163 100%);
-            color: #ff6b8b;
+            background: linear-gradient(135deg, black 0%, #163   100%);
+            color:#6c6;
             min-height: 100vh;
             padding: 20px;
         }
@@ -44,31 +44,31 @@
         
         .logo-icon {
             font-size: 2.5rem;
-            color: #6c63ff;
+            color: #7edcff;
         }
         
         h1 {
             font-size: 2.5rem;
-            background: linear-gradient(to right, #6c63ff, #ff6b8b);
+            background: linear-gradient(to right, #6c6, #007bff);
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
             margin-bottom: 10px;
         }
         
         .subtitle {
-            color: #aaa;
+            color: #007bff;
             font-size: 1.1rem;
             margin-bottom: 15px;
         }
         
         .credits {
             font-size: 0.9rem;
-            color: #777;
+            color: #007bff;
             margin-top: 15px;
         }
         
         .credits a {
-            color: #a0a0c0;
+            color: #007bff;
             text-decoration: none;
         }
         
@@ -89,7 +89,7 @@
             display: flex;
             align-items: center;
             justify-content: space-between;
-            border-bottom: 1px solid green;
+            border-bottom: 1px solid blue;
         }
         
         .chat-header h2 {
@@ -104,14 +104,14 @@
             align-items: center;
             gap: 8px;
             font-size: 0.9rem;
-            color: #aaa;
+            color: #007bff;
         }
         
         .status-indicator {
             width: 10px;
             height: 10px;
             border-radius: 50%;
-            background: #4caf50;
+            background: #60a5fa;
         }
         
         .chat-messages {
@@ -133,7 +133,7 @@
         
         .user-message {
             align-self: flex-end;
-            background: linear-gradient(to right, #6c63ff, #8a84ff);
+            background: linear-gradient(to right, #00B2FF, #007bff);
             border-bottom-right-radius: 5px;
         }
         
@@ -257,12 +257,12 @@
         
         .feature-card:hover {
             transform: translateY(-5px);
-            border-color: #6a0dad;
+            border-color: #007bff;
         }
         
         .feature-card i {
             font-size: 2rem;
-            color: #ff6b6b;
+            color: #007bff;
             margin-bottom: 15px;
         }
         
@@ -271,14 +271,14 @@
         }
         
         .feature-card p {
-            color: #32CD32;
+            color: #6c6;
             font-size: 0.9rem;
         }
         
         footer {
             text-align: center;
             padding: 20px;
-            color: #ff2d55;
+            color: #007bff;
             font-size: 0.9rem;
             border-top: 1px solid rgba(255, 255, 255, 0.1);
         }
@@ -331,7 +331,7 @@
             </div>
             <p>An open-source artificial intelligence assistant that can help with various tasks, answer questions, and provide information and help you generate pictures.</p>
             <div class="credits">
-                <p>Developed by <a href="#" target="_blank">Sancho Tech</a> | Powered by <a href="#" target="_blank">Magneto Tech inc<inc></a></p>
+                <p>Developed by <a href="#" target="_blank">Sancho Tech</a> | Powered by <a href="#" target="_blank">Sancho Tech<inc></a></p>
             </div>
         </header>
         
@@ -349,7 +349,7 @@
             <div class="feature-card">
                 <i class="fas fa-lock"></i>
                 <h4>Privacy Focused</h4>
-                <p>Your conversations are not seen by us only you can see them and we don't use ur messages for training models.</p>
+                <p>Your conversations are not seen by us only you can see them and we don't use your messages for training models.</p>
             </div>
         </div>
         
@@ -381,7 +381,7 @@
         </div>
         
         <footer>
-            <p>X-WAVE AI &copy; 2026| Free Open Source AI | Made with <i class="fas fa-heart" style="color:#ff6b8b;"></i> by Sancho Tech</p>
+            <p>X-WAVE AI &copy; 2026| Free Open Source AI | Made with ♥️<i class="fas fa-heart" style="color:#007bff;"></i> by Sancho Tech</p>
         </footer>
     </div>
 
@@ -405,7 +405,7 @@
             messageHeader.className = 'message-header';
             messageHeader.innerHTML = isUser 
                 ? `<span><i class="fas fa-user"></i> You</span><span>${timeString}</span>`
-                : `<span><i class="fas fa-robot"></i> SilentGhost AI</span><span>${timeString}</span>`;
+                : `<span><i class="fas fa-robot"></i> X-WAVE AI</span><span>${timeString}</span>`;
             
             const messageContent = document.createElement('p');
             messageContent.textContent = content;
@@ -424,7 +424,7 @@
             typingDiv.id = 'typingIndicator';
             
             typingDiv.innerHTML = `
-                <span>SilentByte AI is typing</span>
+                <span>X-WAVE AI is typing</span>
                 <div class="typing-dots">
                     <span></span>
                     <span></span>
